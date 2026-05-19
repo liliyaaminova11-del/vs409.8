@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Тьютор - Изучение программирования</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовок приложения -->
+        <header class="header">
+            <h1>JS Тьютор</h1>
+            <p class="subtitle">Интерактивный помощник по изучению JavaScript</p>
+        </header>
+
+        <!-- Блок с описанием текущей задачи -->
+        <section class="task-section">
+            <h2>Задача <span id="task-number">1</span></h2>
+            <div class="task-description" id="task-description">
+                Загрузка задачи...
+            </div>
+            <div class="task-nav">
+                <button id="prev-task" class="btn btn-secondary">&larr; Предыдущая</button>
+                <button id="next-task" class="btn btn-secondary">Следующая &rarr;</button>
+            </div>
+        </section>
+
+        <!-- Блок для ввода кода -->
+        <section class="code-section">
+            <label for="user-code">Ваш код:</label>
+            <textarea id="user-code" placeholder="Введите ваш JavaScript код здесь..."></textarea>
+        </section>
+
+        <!-- Кнопка проверки кода -->
+        <section class="action-section">
+            <button id="check-btn" class="btn btn-primary">Проверить код</button>
+            <button id="clear-btn" class="btn btn-secondary">Очистить</button>
+        </section>
+
+        <!-- Блок для вывода результата -->
+        <section class="result-section" id="result-section">
+            <h3>Результат проверки</h3>
+            <div id="result-output">
+                <p class="placeholder">Нажмите "Проверить код" для анализа</p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Подключение JavaScript модулей -->
+    <script src="js/tasks.js"></script>
+    <script src="js/ai-checker.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
